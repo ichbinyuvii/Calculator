@@ -2,13 +2,13 @@
 
 Featured in the [YSN Portfolio](https://yuvrajsinghnegi.vercel.app/#projects).
 
-A browser-based calculator with a standard keypad and a set of supplementary math and utility tools.
+This repository contains a standalone, single-file HTML calculator with its own math and utility tools. The live Vercel demo is a separate app and is not built from the source in this repository.
 
 ![YSN Advance Calculator interface](https://yuvrajsinghnegi.vercel.app/images/projects/calculator.webp)
 
 ## Live demo
 
-[Open YSN Advance Calculator](https://ichbinyuvii.github.io/Calculator/)
+[Open the current YSN Advance Calculator](https://ysn-advance-calculator.vercel.app/)
 
 ## Features
 
